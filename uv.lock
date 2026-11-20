@@ -4,11 +4,11 @@ requires-python = ">=3.15"
 
 [[package]]
 name = "markdown"
-version = "3.11.3"
+version = "3.11.5"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ca/eb/dc0fd6eff604bfb870b7fb68b90985a32caaf3c76f67736bbf7f438acd59/markdown-3.11.3.tar.gz", hash = "sha256:81eb91631dc97ad1efbc76019ef0f80fe90ca49ddf81546752d79989c3bfff3e", size = 498810, upload-time = "2026-11-05T20:30:52.926Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5e/95/13b149762bf89b86124cb1938b248dcc7419b6bd0fedc4383704d61fac75/markdown-3.11.5.tar.gz", hash = "sha256:83f67474e06186dd2e60ff10c324dcdb90342479a83d9d16413b39ab3e4899d8", size = 515751, upload-time = "2026-12-25T01:29:02.324Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/6f/1fa8970e960e5c832874399e6efa564870ade8206d57fef5d5e296b834f5/markdown-3.11.3-py3-none-any.whl", hash = "sha256:e1a31a112232504d753e5c01bb8c2de90d3f0ba986b063e10770cf7695b09e73", size = 116758, upload-time = "2026-11-05T20:30:51.775Z" },
+    { url = "https://files.pythonhosted.org/packages/90/c6/a60b9c563fac91489ec9c90b325ae2c375716dc84b84702bfad71c35d85a/markdown-3.11.5-py3-none-any.whl", hash = "sha256:4bf779938bcae68e41a4dafe94d1162e15ceb29ef2812d2507642c82bc608151", size = 123864, upload-time = "2026-12-25T01:29:01.239Z" },
 ]
 
 [[package]]
@@ -22,15 +22,15 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "markdown", specifier = "==3.11.3" },
-    { name = "png", specifier = "==0.0.2" },
+    { name = "markdown", specifier = "==3.11.5" },
+    { name = "png", specifier = "==0.0.4" },
 ]
 
 [[package]]
 name = "png"
-version = "0.0.2"
+version = "0.0.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ab/f1/7846ecf1ac8dac3e8b88e273703b8d3cea1157e50f8eded5f9d6ac3296d4/png-0.0.2.tar.gz", hash = "sha256:e99b8a06d5996e803268cf816b96916936802abe26b31f3d5ad25331ab795c76", size = 98634, upload-time = "2026-11-17T05:44:03.996Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/55/25/6085fe8d57a518c09c6f4f9c9876cc846631d6709c4e31503024686d17f1/png-0.0.4.tar.gz", hash = "sha256:c6373a17410fdeca90d7aea7358adc6a616da8aebcf532d65da2909dcdb624e0", size = 108422, upload-time = "2026-12-31T08:45:34.521Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/95/9d/b5f28dda480bd18a7a57ea94345c9f49f3d3cfb9adb7daf786bfa0ebc500/png-0.0.2-py3-none-any.whl", hash = "sha256:c92709abc779178917089603439279b6125b485521f82a2ec7f6125212f8b2df", size = 108717, upload-time = "2026-11-17T05:44:02.55Z" },
+    { url = "https://files.pythonhosted.org/packages/af/01/8440e799ee34e9d93b3a7a84038d21790e258ae11aa872cb8dd290f8f71f/png-0.0.4-py3-none-any.whl", hash = "sha256:19146b85d2f0d6695a98aba1add20828389592dd430a3e7f2f6c75f626913121", size = 112371, upload-time = "2026-12-31T08:45:33.387Z" },
 ]
